@@ -1,0 +1,30 @@
+{
+  "engine": "Microsoft Edge Chromium",
+  "sha256": "0c3db365b8c3655d0e66aa04d0c0b350c6f03d9193dff18b38b0f11c83de9ce3",
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "status": "PASS",
+      "checks": "assets, EN/AR, overflow, modal, motion, audio, CSP, runtime"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "status": "PASS",
+      "checks": "assets, EN/AR, overflow, modal, motion, audio, CSP, runtime"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "status": "PASS",
+      "checks": "assets, EN/AR, overflow, modal, motion, audio, CSP, runtime"
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "status": "PASS",
+      "checks": "assets, EN/AR, overflow, modal, motion, audio, CSP, runtime"
+    }
+  ]
+}
